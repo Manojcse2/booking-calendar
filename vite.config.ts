@@ -12,6 +12,6 @@ export default defineConfig({
       '@': resolve(__dirname, './src'),
     },
   },
-  // Add this for GitHub Pages deployment
-  base: './',
+  // Important: Set base for GitHub Pages
+  base: '/booking-calendar/',
 })
